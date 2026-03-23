@@ -1,0 +1,6 @@
+*.key
+*privatekey*
+duck.sh
+setupVars.conf
+pixel9.conf
+wg0.conf
